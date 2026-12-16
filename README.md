@@ -33,7 +33,7 @@ The complete [Genesis](https://github.com/luwn-dev/Niron-Genesis) source snapsho
 
 ## Next integration milestone
 
-The [SDO roadmap](https://github.com/luwn-dev/Niron-SDO/blob/main/docs/DEVELOPMENT_ROADMAP.md) prioritizes reproducible self-hosted compiler generations, then verified resource budgets, ownership, replay and executable evidence. This kit currently reproduces only its pinned Genesis pipeline; no claim of compiler self-hosting or BOLT/BITE/MEoW support. Integrate reviewed Crystal/frontend snapshots offline with explicit pins, byte comparisons and failure preservation.
+The [SDO roadmap](https://github.com/luwn-dev/Niron-SDO/blob/main/docs/DEVELOPMENT_ROADMAP.md) prioritizes reproducible self-hosted compiler generations, then verified resource budgets, ownership, replay and executable evidence. This kit currently reproduces only its pinned Genesis pipeline; no claim of compiler self-hosting or full verified ownership/resource-budget or executable-evidence support. Integrate reviewed Crystal/frontend snapshots offline with explicit pins, byte comparisons and failure preservation.
 
 ## License
 
