@@ -31,6 +31,10 @@ Python — только один способ первоначальной за�
 
 Полный снимок [Genesis](https://github.com/luwn-dev/Niron-Genesis) закреплён в [GENESIS_REVISION](vendor/GENESIS_REVISION) и не загружается во время сборки. CI выполняет две сборки и проверяет ошибки. Далее — интеграция [Crystal B0/E0](https://github.com/luwn-dev/Niron-SDO) и минимальный самохостящийся компилятор. [Дорожная карта](https://github.com/luwn-dev/.github/blob/main/ROADMAP.md).
 
+## Следующий этап интеграции
+
+[Дорожная карта SDO](https://github.com/luwn-dev/Niron-SDO/blob/main/docs/DEVELOPMENT_ROADMAP.md) ставит воспроизводимые поколения самохостящегося компилятора перед проверяемыми бюджетами, владением, replay и доказательствами бинарников. Этот комплект сейчас воспроизводит только закреплённую Genesis-цепочку; самохостинг и BOLT/BITE/MEoW не заявляются. Интегрировать проверенные снимки Crystal/frontend без сети, с явными pin, побайтовой проверкой и сохранением результата при ошибке.
+
 ## Лицензия
 
 [Apache License 2.0](LICENSE). Закреплённый Genesis распространяется под той же лицензией ([копия](vendor/genesis/LICENSE)). Исходный снимок не изменён, кроме добавления лицензии; первоначальная ревизия сохранена в GENESIS_REVISION.
