@@ -31,6 +31,10 @@ The Python command is only one possible initial byte writer. After G0, the scrip
 
 The complete [Genesis](https://github.com/luwn-dev/Niron-Genesis) source snapshot is pinned by [GENESIS_REVISION](vendor/GENESIS_REVISION), not dynamically fetched at build time. CI rebuilds twice and tests failures. Next: incorporate the restricted [Crystal B0/E0](https://github.com/luwn-dev/Niron-SDO) chain and a minimal self-hosting compiler. [Roadmap](https://github.com/luwn-dev/.github/blob/main/ROADMAP.md).
 
+## Next integration milestone
+
+The [SDO roadmap](https://github.com/luwn-dev/Niron-SDO/blob/main/docs/DEVELOPMENT_ROADMAP.md) prioritizes reproducible self-hosted compiler generations, then verified resource budgets, ownership, replay and executable evidence. This kit currently reproduces only its pinned Genesis pipeline; no claim of compiler self-hosting or BOLT/BITE/MEoW support. Integrate reviewed Crystal/frontend snapshots offline with explicit pins, byte comparisons and failure preservation.
+
 ## License
 
 [Apache License 2.0](LICENSE). The pinned Genesis code is distributed under the same license ([copy](vendor/genesis/LICENSE)). The pinned snapshot is unchanged except for this license overlay; its original revision remains in GENESIS_REVISION.
