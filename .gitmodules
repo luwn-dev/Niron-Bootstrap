@@ -1,3 +1,6 @@
 [submodule "toolchain/sdo"]
 	path = toolchain/sdo
 	url = https://github.com/luwn-dev/Niron-SDO.git
+[submodule "upstream/genesis"]
+	path = upstream/genesis
+	url = https://github.com/luwn-dev/Niron-Genesis.git

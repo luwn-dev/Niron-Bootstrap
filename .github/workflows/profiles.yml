@@ -16,5 +16,7 @@ jobs:
           sh scripts/prepare-source.sh puppy
           sh scripts/prepare-source.sh cc
           sh scripts/prepare-source.sh spark
+      - name: Check shared pins and the Puppy offline snapshot
+        run: sh scripts/check-pins.sh
       - name: Test Genesis, SDO and Puppy Core
         run: sh scripts/check-profiles.sh
