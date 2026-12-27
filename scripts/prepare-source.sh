@@ -2,12 +2,13 @@
 # Acquisition only. Never called by the offline build.
 set -eu
 cd "$(dirname "$0")/.."
+dest=toolchain/${1-}
 case "${1-}" in
     puppy) repo=Niron-Puppy;;
     cc) repo=Niron-CC;;
-    *) echo "usage: sh scripts/prepare-source.sh puppy|cc" >&2; exit 2;;
+    spark) repo=Niron-Spark; dest=boot/spark;;
+    *) echo "usage: sh scripts/prepare-source.sh puppy|cc|spark" >&2; exit 2;;
 esac
-dest=toolchain/$1
 pin=$(cat "$dest.rev")
 case "$pin" in *[!0-9a-f]*|'') exit 2;; esac
 [ "${#pin}" = 64 ] || exit 2

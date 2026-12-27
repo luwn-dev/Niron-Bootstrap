@@ -15,5 +15,6 @@ jobs:
         run: |
           sh scripts/prepare-source.sh puppy
           sh scripts/prepare-source.sh cc
+          sh scripts/prepare-source.sh spark
       - name: Test Genesis, SDO and Puppy Core
         run: sh scripts/check-profiles.sh
