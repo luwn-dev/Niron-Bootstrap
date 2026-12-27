@@ -55,3 +55,11 @@ rc=0
 "$d/example" || rc=$?
 [ "$rc" = 42 ]
 echo 'NironCC native example exit 42'
+"$d/nironcc" < toolchain/cc/tests/probe.c > "$d/call"
+chmod +x "$d/call"
+rc=0
+"$d/call" || rc=$?
+[ "$rc" = 42 ]
+echo 'NironCC native add(19,23) exit 42'
+manifest="$PWD/toolchain/cc.sha256"
+(cd "$d" && sha256sum -c "$manifest")
