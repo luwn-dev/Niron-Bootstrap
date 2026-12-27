@@ -1,0 +1,19 @@
+name: Integration profiles
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          submodules: true
+      - name: Acquire pinned sources
+        run: |
+          sh scripts/prepare-source.sh puppy
+          sh scripts/prepare-source.sh cc
+      - name: Test Genesis, SDO and Puppy Core
+        run: sh scripts/check-profiles.sh

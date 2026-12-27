@@ -1,0 +1,3 @@
+[submodule "toolchain/sdo"]
+	path = toolchain/sdo
+	url = https://github.com/luwn-dev/Niron-SDO.git

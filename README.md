@@ -10,6 +10,8 @@
 
 Niron Bootstrap rebuilds native Genesis tools from an audited 250-byte Linux x86-64 G0 seed. It verifies canonical NAS0/HEX reproduction, compares independent named and indexed linking paths and executes the same linked ELF (exit 42). It is an offline bootstrap kit, not a self-hosting Niron compiler.
 
+[Integration plan and checkout instructions (RU)](docs/PLAN.ru.md)
+
 ## Quick start (Linux x64)
 
 From the source checkout or offline kit, supply the matching G0 binary:
